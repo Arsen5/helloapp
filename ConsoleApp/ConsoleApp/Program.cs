@@ -13,6 +13,8 @@
         static void Main(string[] args)
         {
             Console.WriteLine("hello everyone");
+            greetWhite();
+            greetBlack();
         }
     }
 }
